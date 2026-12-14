@@ -1,0 +1,17 @@
+table {
+  width: 660px;
+  border: 1px solid gray;
+}
+th, td {
+  border: 1px solid gray;
+  padding: 12px;
+}
+caption {
+  font-size: 20px;
+}
+.primeira {
+  height: 95px;
+}
+.nota {
+  font-size: 12px;
+}

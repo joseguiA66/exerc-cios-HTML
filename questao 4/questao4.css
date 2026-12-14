@@ -1,0 +1,12 @@
+.caixa {
+  width: 660px;
+}
+img {
+  width: 175px;
+}
+.esquerda {
+  float: left;
+}
+.direita {
+  float: right;
+}
